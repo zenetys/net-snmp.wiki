@@ -1,6 +1,4 @@
-# Zenetys Tips for Net-SNMP
-
-## Compiling under Linux for windows
+# Compiling under Linux for windows
 
 * use --disable-shared to disable building of shared library
 * --enable-static is the default, but I prefer when it's explicit
