@@ -1,5 +1,7 @@
 # Compiling under Linux for windows
 
+Take a look at : https://github.com/net-snmp/net-snmp/blob/master/README.win32
+
 ## Prerequisits 
 
 To build net-snmp with MinGW64 cross compiler, you need (and dependencies) : 
