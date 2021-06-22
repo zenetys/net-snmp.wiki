@@ -1,8 +1,32 @@
 # Compiling under Linux for windows
 
+## Prerequisits 
+
+To build net-snmp with MinGW64 cross compiler, you need (and dependencies) : 
+* mingw32-nsis
+* mingw64-gettext
+* mingw-binutils-generic
+* mingw64-binutils
+* mingw64-cpp
+* mingw64-gcc
+* mingw64-gcc-c++
+* mingw64-headers
+* mingw64-termcap
+* mingw64-win-iconv
+* mingw64-winpthreads
+* mingw64-libgnurx
+* mingw64-openssl-static
+* mingw-filesystem-base
+* mingw64-crt
+* mingw64-filesystem
+* mingw64-openssl
+* mingw64-pkg-config
+* mingw64-zlib-static
+
+## Configuring
+
 * use --disable-shared to disable building of shared library
 * --enable-static is the default, but I prefer when it's explicit
-
 
 <pre>
 $ git clone https://github.com/net-snmp/net-snmp.git --branch v5.9.1 --single-branch
@@ -47,6 +71,8 @@ $ CC=x86_64-w64-mingw32-gcc ./configure --host x86_64-w64-mingw32 --prefix="c:/n
 ---------------------------------------------------------
 </pre>
 
+## Building
+
 <pre>
 $ make -j 4
 (...)
@@ -56,3 +82,6 @@ make[1]: Entering directory '/tmp/net-snmp/mibs'
 make[1]: Leaving directory '/tmp/net-snmp/mibs'
 $ 
 </pre>
+
+## Packaging
+
