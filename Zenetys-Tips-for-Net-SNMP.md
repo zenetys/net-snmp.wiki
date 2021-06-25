@@ -6,23 +6,7 @@ Take a look at : https://github.com/net-snmp/net-snmp/blob/master/README.win32
 
 To build net-snmp with MinGW64 cross compiler, you need (and dependencies) : 
 * mingw32-nsis
-* mingw64-gettext
-* mingw-binutils-generic
-* mingw64-binutils
-* mingw64-cpp
-* mingw64-gcc
-* mingw64-gcc-c++
-* mingw64-headers
-* mingw64-termcap
-* mingw64-win-iconv
-* mingw64-winpthreads
-* mingw64-libgnurx
-* mingw64-openssl-static
-* mingw-filesystem-base
-* mingw64-crt
-* mingw64-filesystem
 * mingw64-openssl
-* mingw64-pkg-config
 * mingw64-zlib-static
 
 ## Configuring
