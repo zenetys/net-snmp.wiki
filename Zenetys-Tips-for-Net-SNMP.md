@@ -69,5 +69,50 @@ make[1]: Leaving directory '/tmp/net-snmp/mibs'
 $ 
 </pre>
 
-## Packaging
+# Easy packaging building for Windows under Linux
 
+<pre>
+$ cd /tmp
+$ git clone https://github.com/zenetys/net-snmp.git
+$ cd net-snmp
+$ ./win32/dist/build-mingw32
+(...)
+# docker build from fedora
+(...)
+# (@docker) configure
+(...)
+# (@docker) make
+(...)
+# (@docker) makensis
+(...)
+Output: "net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe"
+Install: 7 pages (448 bytes), 9 sections (2 required) (295128 bytes), 1610 instructions (45080 bytes), 4137 strings (75958 bytes), 1 language table (374 bytes).
+Uninstall: 1 page (128 bytes), 1 section (32792 bytes), 640 instructions (17920 bytes), 3618 strings (38058 bytes), 1 language table (226 bytes).
+Datablock optimizer saved 152198 bytes (~0.5%).
+
+Using lzma (compress whole) compression.
+
+EXE header size:              109056 / 93696 bytes
+Install code:                          (269996 bytes)
+Install data:                          (29011013 bytes)
+Uninstall code+data:                   (87104 bytes)
+Compressed data:             3721223 / 29368113 bytes
+CRC (0x35159FAB):                  4 / 4 bytes
+
+Total size:                  3830283 / 29461813 bytes (13.0%)
++ echo
+
++ echo 'To enter in build docker, type:'
+To enter in build docker, type:
++ echo '  docker run -v /tmp/tmp.pj3ntoBXq1:/tmp -w /tmp -ti net-snmp-pj3ntobxq1 /bin/bash'
+  docker run -v /tmp/tmp.pj3ntoBXq1:/tmp -w /tmp -ti net-snmp-pj3ntobxq1 /bin/bash
++ echo
+
++ [[ -e /tmp/tmp.pj3ntoBXq1/win32-install/net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe ]]
++ cp -v /tmp/tmp.pj3ntoBXq1/win32-install/net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe /home/ben/devel/net-snmp/
+'/tmp/tmp.pj3ntoBXq1/win32-install/net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe' -> '/home/ben/devel/net-snmp/net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe'
++ echo 'Result: net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe'
+Result: net-snmp-5.9.1-1z.x86_64-w64-mingw32.exe
+
+
+</pre>
